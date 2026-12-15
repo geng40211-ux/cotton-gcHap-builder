@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+message: "If you use this software or gcHap construction pipeline, please cite the associated manuscript."
+title: "cotton-gcHap-builder: Reproducible Gene-CDS-Haplotype (gcHap) Construction and QC Pipeline"
+type: software
+license: MIT
+repository-code: "https://github.com/geng40211-ux/cotton-gcHap-builder"
+authors:
+  - family-names: "Geng"
+    given-names: "Han"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+  - family-names: "Pang"
+    given-names: "Xue"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+  - family-names: "Zhang"
+    given-names: "Haobo"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+  - family-names: "Yin"
+    given-names: "Qinwei"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+  - family-names: "Zhang"
+    given-names: "Peng"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+  - family-names: "Zhang"
+    given-names: "Yin"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+  - family-names: "Du"
+    given-names: "Xiongming"
+    email: "duxiongming@caas.cn"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+  - family-names: "Li"
+    given-names: "Hongge"
+    email: "lihongge@caas.cn"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+  - family-names: "He"
+    given-names: "Shoupu"
+    email: "heshoupu@caas.cn"
+    orcid: "https://orcid.org/0000-0001-8434-5484"
+    affiliation: "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, Institute of Cotton Research, Chinese Academy of Agricultural Sciences"
+keywords:
+  - cotton
+  - gene-CDS-haplotype
+  - gcHap
+  - population genomics
+  - nonsynonymous SNP
+preferred-citation:
+  type: article
+  title: "A gene-CDS-haplotype atlas of cotton reveals population differentiation and geographic dispersal"
+  journal: "Genome Biology"
+  year: 2026
+  authors:
+    - family-names: "Geng"
+      given-names: "Han"
+    - family-names: "Pang"
+      given-names: "Xue"
+    - family-names: "Zhang"
+      given-names: "Haobo"
+    - family-names: "Yin"
+      given-names: "Qinwei"
+    - family-names: "Zhang"
+      given-names: "Peng"
+    - family-names: "Zhang"
+      given-names: "Yin"
+    - family-names: "Du"
+      given-names: "Xiongming"
+    - family-names: "Li"
+      given-names: "Hongge"
+    - family-names: "He"
+      given-names: "Shoupu"

@@ -1,0 +1,12 @@
+name: cotton-gchap-builder
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.9
+  - vcftools=0.1.16
+  - bcftools>=1.9
+  - htslib>=1.9
+  - snpeff=4.5
+  - openjdk>=8

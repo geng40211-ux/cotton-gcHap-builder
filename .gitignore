@@ -1,0 +1,41 @@
+# Large genomic inputs and intermediate outputs
+*.vcf
+*.vcf.gz
+*.vcf.bgz
+*.tbi
+*.csi
+*.bcf
+*.hapmap
+*.hapmap.gz
+*.bed
+*.bim
+*.fam
+*.bam
+*.bai
+*.cram
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.tar.gz
+*.tgz
+*.zip
+
+# Keep synthetic example data tracked
+!example_data/
+!example_data/**
+
+# Pipeline outputs & logs
+results*/
+output*/
+example_output/
+haplotype_results/
+logs/
+*.log
+*.out
+*.err
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/

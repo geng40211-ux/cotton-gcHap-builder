@@ -1,0 +1,2 @@
+# All Python scripts (02–05) rely solely on the Python (>=3.9) standard library.
+# No third-party Python packages are required.
