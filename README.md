@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-%3E%3D3.9-brightgreen.svg)](requirements.txt)
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25323047.svg)](https://doi.org/10.5281/zenodo.25323047)
 
 Reproducible **gene-CDS-haplotype (gcHap)** dataset construction, format conversion, and quality-control pipeline accompanying the manuscript:
 
